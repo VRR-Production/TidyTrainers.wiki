@@ -1,1 +1,1 @@
-*name - Have left the project.
+*name - have since left their position
