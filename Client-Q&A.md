@@ -171,7 +171,7 @@ Answer currently not available or recorded.
 
 
 
-Updates & Deliverables
+## Updates & Deliverables
 
 
 ► Will we be expected to give periodic updates? If so, to who?
@@ -183,3 +183,34 @@ Milestone deliverables will be submitted to Nikki. Nikki and Anthony will be dir
 ► How might you prefer updates to be presented? (screenshots, gifs, notes, a combination, etc.)
 
 Answer currently not available or recorded.
+
+
+## Legal & Other
+
+► Are we allowed to model our assets after objects from Westgate’s affiliated companies?
+
+Yes. We’re tasked with re-creating the scene as accurately as possible.
+
+► Will we be bound by a non-disclosure agreement? What are those details?
+
+Thorough answer currently not available or recorded.
+
+At this moment, we are allowed to share the development with those not directly associated with the development group, but certain documents are not to be openly shared. These are mostly the resources provided by the client (task lists, task statistics, company information).
+
+► Are we allowed to consult with other students for additional advice or feedback? (playtesting, interior design, animation, audio, etc.)
+
+Yes. It is encouraged.
+
+► Will we be allowed to use this project as a portfolio piece?
+
+Yes.
+
+► If satisfied with the product, would you be willing to provide a testimonial for our work if requested?
+
+Answer currently not available or recorded.
+
+
+
+
+This is the end of the client questions and answers section.
+
