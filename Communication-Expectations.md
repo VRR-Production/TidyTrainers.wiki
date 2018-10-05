@@ -18,4 +18,3 @@ Effectively communicate the status of your assignments by managing your designat
 Effectively communicate the hours you are investing towards the project each week.
 Record time from class sessions, project discussions (outside of class), project research and development (outside of class), or any size-able working durations that pertain to the project.
 Submitted data will be primarily recorded by Thea and redistributed to individuals at the end of the quarter.
-Time Tracking Form available here: https://goo.gl/forms/nsDukUyKzjAxNyTP2
