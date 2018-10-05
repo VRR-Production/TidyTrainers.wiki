@@ -1,6 +1,6 @@
 Tidy Trainers is a virtual reality simulation for the purposes of training Westgate Resort housekeepers in resetting and restocking standard one-bedroom deluxe units associated with departure cleanings.
 
-Synopsis 
+## Synopsis 
 
 The simulation is set in a hypothetical scenario where the user is an untrained, new hire for the Westgate’s housekeeping staff. 
 
