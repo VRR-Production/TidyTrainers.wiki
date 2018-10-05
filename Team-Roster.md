@@ -4,43 +4,43 @@ The Team Roster lists team members once. It is prioritized by leadership roles, 
 
 
 ## Executive Producers:
-Nikki Dunsire
-Anthony Pires
+* Nikki Dunsire
+* Anthony Pires
 
 ## Co-Producers: 
-Thea Moon
+* Thea Moon
 
 ## UI/UX Lead:
-Vanessa Villa
+* Vanessa Villa
 
 ## UI/UX Team:
-Patron Clark
-Dasha Moyer
+* Patron Clark
+* Dasha Moyer
 
 ## Audio Engineer: 
-Jerryd Perry
-Richard Paskvan
+* Jerryd Perry
+* Richard Paskvan
 
 ## Lead Visual Artist: 
-Toby Wolfe
+* Toby Wolfe
 
 ## Visual Artists:
-Annie Johnson
-*Chris Snegireff
-Dominique Fitowski
-Jerryd Perry
-Navarre Packham
-Patron Clark
-*Alexandra Hunter
+* Annie Johnson
+* *Chris Snegireff
+* Dominique Fitowski
+* Jerryd Perry
+* Navarre Packham
+* Patron Clark
+* *Alexandra Hunter
 
 ## Lead Programmer: 
-*Stephen Ouellette
-*Kailani Piñon
-Dasha Moyer
+* *Stephen Ouellette
+* *Kailani Piñon
+* Dasha Moyer
 
 
 ## Programmers:
-Alex Dauenhauer
-Aziz Alkhelaiwi
-Damon Smith
-Richard Paskvan
+* Alex Dauenhauer
+* Aziz Alkhelaiwi
+* Damon Smith
+* Richard Paskvan
