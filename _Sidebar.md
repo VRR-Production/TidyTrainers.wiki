@@ -13,7 +13,7 @@
 ## Work Flow
 
 > * [BUGS](https://github.com/VRR-Production/TidyTrainers/wiki/Programming:-Known-Bugs-&-Fixes)
-> * [Programming: Movement](https://github.com/VRR-Production/TidyTrainers/wiki/Programming:-Movement-Related-Functions)
+> * [Movement](https://github.com/VRR-Production/TidyTrainers/wiki/Programming:-Movement-Related-Functions)
 > * [Art: Modeling Assistance](https://github.com/VRR-Production/TidyTrainers/wiki/Art-Team:-Modelling)
 > * [Art: Texturing](https://github.com/VRR-Production/TidyTrainers/wiki/Art-Team:-Texturing)
 > * [Art: Exporting](https://github.com/VRR-Production/TidyTrainers/wiki/Art-Team:-Exporting)
