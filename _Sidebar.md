@@ -13,7 +13,7 @@
 ## Work Flow
 
 > * [BUGS](https://github.com/VRR-Production/TidyTrainers/wiki/Programming:-Known-Bugs-&-Fixes)
-> * [VRTK] ()
+> * [VRTK] (https://github.com/VRR-Production/TidyTrainers/wiki/Programming:-VRTK)
 > * [Movement](https://github.com/VRR-Production/TidyTrainers/wiki/Programming:-Movement-Related-Functions)
 > * [State Changes] (https://github.com/VRR-Production/TidyTrainers/wiki/Programming:-State-Changes)
 > * [Particles & Refinement] (https://github.com/VRR-Production/TidyTrainers/wiki/Programming:-Particles-&-Refinement)
