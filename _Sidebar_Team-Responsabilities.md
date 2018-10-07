@@ -22,7 +22,8 @@ The  Credits lists team members according to all their involvement in varying ar
 * Vanessa Villa
 
 ### Lead Audio Engineer: 
-* Haneen Bakhashwain
+* Jerryd Perry
+*Haneen Bakhashwain
 
 ### Lead Programmer: 
 * *Stephen Ouellette
