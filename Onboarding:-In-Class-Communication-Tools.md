@@ -4,7 +4,7 @@ As you enter the classroom you will notice 3 large sections of charts or boards 
 
 The Sprint Board is broken up into 3 columns and 3 rows, which at first glance should be pretty self-explanatory, but just so that no one gets lost, let's break them down.
 
-## The Sprint:
+## The Sprint
 
 In the Top Left corner you will see a big blue sheet of paper listing which Sprint we are on. A Sprint is a period of time in which all work on the board should be finished. In this case, our sprints have been broken down into 2 week intervals, at the end of which we should have a completed / updated .exe that we can hand in if necessary.
 
