@@ -13,7 +13,7 @@ Sincerely,
 
 ***
 
-### If you are ew or returning after a break: Welcome to the project! There are a few places that you need to check out before really getting going with this project.
+### If you are new or returning after a break: Welcome to the project! There are a few places that you need to check out before really getting going with this project.
 
 ## Onboarding:
 > * [Code of Conduct](https://github.com/VRR-Production/TidyTrainers/wiki/Onboarding:-Code-of-Conduct)
