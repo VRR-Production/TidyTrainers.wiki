@@ -13,11 +13,11 @@
 ## Work Flow
 
 > * [BUGS](https://github.com/VRR-Production/TidyTrainers/wiki/Programming:-Known-Bugs-&-Fixes)
-> * [VRTK] (https://github.com/VRR-Production/TidyTrainers/wiki/Programming:-VRTK)
+> * [VRTK](https://github.com/VRR-Production/TidyTrainers/wiki/Programming:-VRTK)
 > * [Movement](https://github.com/VRR-Production/TidyTrainers/wiki/Programming:-Movement-Related-Functions)
-> * [State Changes] (https://github.com/VRR-Production/TidyTrainers/wiki/Programming:-State-Changes)
-> * [Particles & Refinement] (https://github.com/VRR-Production/TidyTrainers/wiki/Programming:-Particles-&-Refinement)
-> * [Misc. Small Things] (https://github.com/VRR-Production/TidyTrainers/wiki/Programming:-Misc-Small-Things)
+> * [State Changes](https://github.com/VRR-Production/TidyTrainers/wiki/Programming:-State-Changes)
+> * [Particle Refinement](https://github.com/VRR-Production/TidyTrainers/wiki/Programming:-Particles-&-Refinement)
+> * [Misc. Small Things](https://github.com/VRR-Production/TidyTrainers/wiki/Programming:-Misc-Small-Things)
 > * [Art: Modeling Assistance](https://github.com/VRR-Production/TidyTrainers/wiki/Art-Team:-Modelling)
 > * [Art: Texturing](https://github.com/VRR-Production/TidyTrainers/wiki/Art-Team:-Texturing)
 > * [Art: Exporting](https://github.com/VRR-Production/TidyTrainers/wiki/Art-Team:-Exporting)
