@@ -4,6 +4,8 @@
 
 ## Execution
 
+## Testing
+
 ## BUGS
 
 # Sweeping / Mopping / Vacuuming
@@ -11,6 +13,8 @@
 ## Plan
 
 ## Execution
+
+## Testing
 
 ## BUGS
 
@@ -20,6 +24,8 @@
 
 ## Execution
 
+## Testing
+
 ## BUGS
 
 # Heavy Physical Object Interactions
@@ -27,5 +33,7 @@
 ## Plan
 
 ## Execution
+
+## Testing
 
 ## BUGS
