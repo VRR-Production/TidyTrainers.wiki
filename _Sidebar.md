@@ -11,16 +11,21 @@
 > * [Work Specifications](https://github.com/VRR-Production/TidyTrainers/wiki/Onboarding:-Work-Specifications)
 
 ## Work Flow
-
+### Programming
 > * [PROGRAMMING: BUGS](https://github.com/VRR-Production/TidyTrainers/wiki/Programming:-Known-Bugs-&-Fixes)
 > * [PROGRAMMING: VRTK](https://github.com/VRR-Production/TidyTrainers/wiki/Programming:-VRTK)
 > * [PROGRAMMING: Movement](https://github.com/VRR-Production/TidyTrainers/wiki/Programming:-Movement-Related-Functions)
 > * [PROGRAMMING: State Changes](https://github.com/VRR-Production/TidyTrainers/wiki/Programming:-State-Changes)
 > * [PROGRAMMING: Particle Refinement](https://github.com/VRR-Production/TidyTrainers/wiki/Programming:-Particles-&-Refinement)
 > * [PRGRAMMING: Misc. Small Things](https://github.com/VRR-Production/TidyTrainers/wiki/Programming:-Misc-Small-Things)
+### Art
 > * [ART: Modeling Assistance](https://github.com/VRR-Production/TidyTrainers/wiki/Art-Team:-Modelling)
 > * [ART: Texturing](https://github.com/VRR-Production/TidyTrainers/wiki/Art-Team:-Texturing)
 > * [ART: Exporting](https://github.com/VRR-Production/TidyTrainers/wiki/Art-Team:-Exporting)
+### UI/UX/Sound
+> * [UI / UX: Clipboard](https://github.com/VRR-Production/TidyTrainers/wiki/UI-UX:-Clipboard)
+> * [UI / UX: Other Functions](https://github.com/VRR-Production/TidyTrainers/wiki/UI-UX:-Other-Functions)
+> * [Sound: Compiling & Implementation](https://github.com/VRR-Production/TidyTrainers/wiki/Sound:-Compiling-&-implementation)
 
 ## Design Info
 
