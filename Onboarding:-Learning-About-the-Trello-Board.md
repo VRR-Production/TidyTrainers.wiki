@@ -1,1 +1,1 @@
-UNDER CONSTRUCTION
+One of the first things you're going to need to know about when you start working on this project is the Trello board. There are lots of resources for learning how to use Trello, but here is the place to learn how the VR&R team utilizes it. 
