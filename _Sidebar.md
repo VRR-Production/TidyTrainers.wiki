@@ -10,6 +10,12 @@
 > * [Project Terminology](https://github.com/VRR-Production/TidyTrainers/wiki/Onboarding:-Project-Terminology)
 > * [Work Specifications](https://github.com/VRR-Production/TidyTrainers/wiki/Onboarding:-Work-Specifications)
 
+## Operations
+> * [Small Group Meetings](https://github.com/VRR-Production/TidyTrainers/wiki/Operations:-Small-Group-Meetings)
+> * [Stand Up Meetings](https://github.com/VRR-Production/TidyTrainers/wiki/Operations:-Daily-Stand-Up)
+> * [Testing](https://github.com/VRR-Production/TidyTrainers/wiki/Operations:-Testing)
+> * [Retrospective](https://github.com/VRR-Production/TidyTrainers/wiki/Operations:-Retrospective)
+
 ## Work Flow
 ### Programming
 > * [PROGRAMMING: BUGS](https://github.com/VRR-Production/TidyTrainers/wiki/Programming:-Known-Bugs-&-Fixes)
