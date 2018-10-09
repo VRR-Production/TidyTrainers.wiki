@@ -15,11 +15,11 @@ In the Top Left corner you will see a big blue sheet of paper listing which Spri
 * [Small Group Meetings](https://github.com/VRR-Production/TidyTrainers/wiki/Operations:-Small-Group-Meetings)
 > There is a small group meeting at the beginning and end of every work day.
 * [Daily Stand Up](https://github.com/VRR-Production/TidyTrainers/wiki/Operations:-Daily-Stand-Up)
-> There is a Stand Up at the beginning and end of every work day.
+> There is a Stand Up at the beginning of every work day.
 * [Testing](https://github.com/VRR-Production/TidyTrainers/wiki/Operations:-Testing)
 > Testing occurs after the opening Stand Up on Week 1 of every sprint.
 * [Retrospective](https://github.com/VRR-Production/TidyTrainers/wiki/Operations:-Retrospective) 
-> There is a retrospective in place of the closing Stand Up at the end of the second week of every sprint.
+> There is a retrospective is added to the end of the Daily Stand Up ever Week 1 following the first sprint.
 
 ## Weekly Goals
 
