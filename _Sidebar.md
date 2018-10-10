@@ -10,6 +10,10 @@
 > * [Project Terminology](https://github.com/VRR-Production/TidyTrainers/wiki/Onboarding:-Project-Terminology)
 > * [Work Specifications](https://github.com/VRR-Production/TidyTrainers/wiki/Onboarding:-Work-Specifications)
 
+## Notes
+
+> * [Notes](https://github.com/VRR-Production/TidyTrainers/wiki/Notes)
+
 ## Operations
 > * [Small Group Meetings](https://github.com/VRR-Production/TidyTrainers/wiki/Operations:-Small-Group-Meetings)
 > * [Stand Up Meetings](https://github.com/VRR-Production/TidyTrainers/wiki/Operations:-Daily-Stand-Up)
