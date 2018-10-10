@@ -71,7 +71,7 @@ The Tutorial Door or the Play door, at which point they will be taken to one of 
 * The Bathroom
 
 ***
-#The Functions Board
+# The Functions Board
 
 As you enter the room, you will notice a long string of cards on the wall to the right. This is the Functions Board which allows programmers and testers to communicate visually with the rest of the team. 
 
