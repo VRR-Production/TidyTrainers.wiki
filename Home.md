@@ -1,5 +1,7 @@
 # Welcome to the TidyTrainers wiki!
 
+[How to Wiki](https://github.com/VRR-Production/TidyTrainers/wiki/How-to-Wiki)
+
 A good place to start would be here:
 >[Welcome to the Project](https://github.com/VRR-Production/TidyTrainers/wiki/!Welcome-to-the-Project)
 
