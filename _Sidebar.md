@@ -44,7 +44,7 @@
 
 ## Roster
 
-> * [Positioins](https://github.com/VRR-Production/TidyTrainers/wiki/Roster:-Positions)
+> * [Positions](https://github.com/VRR-Production/TidyTrainers/wiki/Roster:-Positions)
 > * [Teams](https://github.com/VRR-Production/TidyTrainers/wiki/Roster:-Teams)
 
 ## Client Info
