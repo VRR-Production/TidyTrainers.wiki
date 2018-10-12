@@ -1,6 +1,6 @@
 # Markdown, the language of GitWiki
 ***
-_hit the edit button to see these notes in Markdown_
+# HIT THE "EDIT" BUTTON TO SEE THE COMMANDS IN MARKDOWN
 
 ### Phrase Emphasis
 
