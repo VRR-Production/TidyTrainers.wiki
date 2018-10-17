@@ -9,6 +9,8 @@
 
 * Lights come on/off when switch is interacted with, but in some cases a source is not represented. Where are the lights coming from?
 
+* The hall with the cart feels a little narrow
+
 ## Cart:
 * Red bucket is jittery when attempted to be picked up
 
@@ -112,14 +114,21 @@
 
 * Crown molding
 
+* casserole dish needs textures
+
+* shelves on the lower cabinets
+
 * couch to scale
 
 * paper towels are super shiney
+
+*texture errors on cabinets
 
 
 # Functionality
 
 * Teleporting
+> * can we add more locations to teleport to?
 
 * Sink Faucet needs to be tightened
 
@@ -158,13 +167,23 @@ clipboard implementation
 
 * moving hand by ceiling fan pushes your hand away
 
+* cannot open microwave
+
+* couch intractability
+
 ## Teleporting & Movement:
 * Right hand laser pointer feels cleaner and more natural. I would make both hands like that. 
+
 * When teleporting near certain objects that are open, like the dishwasher door and pull- out drawers to the left of the oven, the player gets launched out of the room.
+
 * Teleporting near corners of the room also launches the player out of the room
+
 * Occasionally there’s a little bit of ‘slide’ that happens when moving near objects
+
 > * When you try to open cabinets and doors, occasionally the user slides backward
+
 * The thumbs don’t appear to be an active (or are only occasionally) so making a fists to grip objects isn’t as natural feeling.
+
 * Is there a way that we can add an indicator that the user needs to turn back toward the sensors – like it does in Robo Recall?
 
 
