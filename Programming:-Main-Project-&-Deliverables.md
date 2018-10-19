@@ -1,0 +1,81 @@
+>Assigned to Kailani Piñon | Last Updated: Thursday 10-18-2018
+
+## Plan
+### Weekly Asset Retrieval Deadlines: Saturday 12:00pm
+_Assets are expected to be received in a timely manner for sufficient time to implement them. Assets received before Saturday (12:00pm) are the most ideal. Anything received afterwards is less likely to be implemented until the following week._
+### Quality Assurance: Artist → Programmer → Main Project
+_Assets will be funneled through the appropriate programmer to ensure that the appropriate scripts and components are applied before being imported as prefabs into the main project. Assets that haven't been tested and set up with their bare minimum components or transform adjustments (if necessary) will not be added to the main project. These components and adjustments are typically the following:_
+* models: colliders, scripts, textures (if available at the time), scale adjustments (if necessary)
+* sprites: pre-positioned on canvas world space (or blocked out for later drag & drop), scripts
+* audio: to be determined
+
+_Messages may be sent out as necessary requesting specific assets that may have been past due or are soon to be expected. If necessary, the appropriate team mates will be contacted (Discord or in-person) if complications occur or in order to better ensure that their assets behave as they intended to within the main project._
+> Note: Previously, we've occasionally skipped the programming setup and dropped the visual assets directly into the project. This added a bit of confusion regarding what the most up-to-date assets were and would sometimes lead to duplicated items.
+
+_Moving forward, I'm requesting that the assets pass from an artist and then a programmer before being passed to the main project for implementation. I don't mind being assigned set-up, but I won't be setting it up in the main project. I have a separate test project dedicated specifically for adding components and adjusting transform information. This is to avoid duplicating assets and to better track and remove outdated assets._
+
+_For assets that I may be responsible for setting up, I will attach the necessary components, save the item as a Unity prefab, export packages to GitHub for storage purposes, and import into the main project. I expect the same from the entire programming team. Each prefab should be an individual item, and not a collection of items (unless it's is absolutely necessary). I should be able to drag and drop the desired object without adding a whole mess of unnecessary assets. It's completely acceptable to have multiple prefabs exported in a single unity package, but I don't want multiple objects associated with each other in a single prefab if they shouldn't be._
+## Execution: Setting Up the Assets
+_My goal is to lay out the scene as the assets and sprint goals are intended. My primary focus is placing the assets in the appropriate location in the scene. I mainly use 4 resources for location decisions:_
+1. [Westgate Resorts Reference Videos](https://drive.google.com/open?id=1z-q1_1dFbQpF-KwOIi6ouMOwz8wED5cP)
+2. [Westgate Resorts Reference Images (via Trello)](https://trello.com/b/Hnkk9Xmb/vrr-art-team)
+3. [Westgate Resorts: One-Bedroom Deluxe Villa 360 Tour](https://www.westgateresorts.com/hotels/florida/orlando/westgate-lakes-resort/accommodations/one-bedroom-deluxe-villa/)
+4. [Westgate Resort Blueprints](https://drive.google.com/open?id=1xCdfWtz_R2Beo_6Iad7_DsFrP9j0NBF4)
+
+_Although an asset should have been funneled through another programmer for quality assurance, my second objective is still to double check if the asset truly behaves as the team agreed upon. If it doesn't behave as intended, I'll contact the appropriate team mates and make note of issues according to their kind (bugs, texture issues, design issues, etc)._
+
+The following branches are reviewed regularly (Tuesdays, Thursdays, Saturdays). I'd like to be mostly download prefabs from the Programming branch, but I'll also be keeping an eye on the other branches throughout the week should I need something or to gently remind another team mate that a particular asset is available.
+* [Modeling](https://github.com/VRR-Production/TidyTrainers/tree/Modeling)
+* [Programming](https://github.com/VRR-Production/TidyTrainers/tree/Programming)
+* [UIDesign](https://github.com/VRR-Production/TidyTrainers/tree/UIDesign)
+* [SoundFX](https://github.com/VRR-Production/TidyTrainers/tree/SoundFX)
+
+## Saving & Accessing the Main Project: Zipping at 4:00pm (Tuesdays)
+**Tuesdays:**
+_I'll start zipping up progress made to the project during class by 4:00pm. Zipping and distributing the latest project can take anywhere between 15 - 60 minutes._
+_The latest zip will then be placed into the instructor's drive, and the previous week's project will be removed. Peers may take a copy if they so choose, although I don't expect them to require the newest project to accomplish their assigned assets._
+_I'll have a test project with the bare minimum content available on GitHub that still retains the asset hierarchy -- thus hopefully reducing some organization time. So long as their assets are being placed in their designated spots in the test project, they should also be imported in those same folders when I attempt to (re-)implement them to the main project._
+ 
+>Less content, particularly assets not relevant to a programmer's particular assignment, is intended to reduce download time and reduce clutter that may otherwise confuse the team mate. 
+
+Absolutely necessary content included in the test project:
+* a textured one-bedroom-deluxe blueprint (framework; no furniture or smaller objects)
+* Oculus Virtual Reality files (OVR)
+* Virtual Reality Tool Kit files (VRTK)
+
+_If they require certain assets, they will be available through GitHub in the Programming branch as prefabs. This way they only take what they need and don't have to sift through a bloated scene and asset hierarchy._
+
+**Wednesdays:**
+_Additionally, I will push the zipped project at home Wednesday mornings. It typically takes 2-6 hours to push, but they should be available sometime before Wednesday evening just in case someone wasn't able to take a copy home at the end of class on Tuesday. A notice will be posted in the Programming channel in Discord._
+
+## Weekend Visual Updates
+_Visual update reports will then be recorded in some fashion (.jpg, .gif, .mp4, etc) and shared through Discord (general channel) over the weekend (day dependent on that week's workload)._
+
+## Sprints & Deliverables: Demonstrating Progress to Client
+_A zipped deliverable package will be available at the end of every 2-week sprint. The packages will consist of a parent folder (Sprint#) that contains the following:_
+* a folder entitled mmddyy_Demo_R#
+* a folder entitled GameProduction_TidyTrainers_Data (required for .exe)
+* a folder entitled Mono (required for .exe)
+* an executable file called GameProduction_TidyTrainers.exe
+* an executable file called UnityCrashHandler64.exe
+* a dynamic link library file called UnityPlayer.dll (required for .exe)
+
+Deliverable Only:
+* a folder entitled Screenshots (with 5+ images)
+* a folder entitled Footage (with 1+ videos)
+>Deliverables: Nov 5, Dec 11
+
+The Unity Project will be delivered separately.
+
+## BUGS 
+_Assets may occasionally conflict or misbehave with other assets they didn't account for or expect. Active issues are noted on the following page:_
+> [Programming: Known Bugs & Fixes](https://github.com/VRR-Production/TidyTrainers/wiki/Programming:-Known-Bugs-&-Fixes)
+
+- - -
+**Additional Miscellaneous Notes:**
+* I try not to engage in conversations about the project after 6:00pm. I make exceptions for the group calls, but if you have a question regarding the project, I'll likely respond the next morning. 
+* Excluding the class session, I mostly spend the first half of the week planning and preparing for upcoming deadlines and expectations. This includes checking if Trello objectives are completed and up-to-date, reviewing and re-visiting documentation and resources provided by client, re-viewing VRTK documentation, and transferring new files onto my home computer.
+* The second half of the week (Thursday onward) is spent implementing assets and contacting team mates via the necessary communication channels should I have any comments, questions, or concerns about collected content.
+* I greatly appreciate when I receive Discord notifications regarding newly uploaded assets.
+* I try to conclude weekly contributions by Sunday afternoons. I'll zip it over the weekend and bring a copy with me on Tuesday.
+* Sunday 7:00, Programming Group Calls | Monday 6:00, UI Group Calls
