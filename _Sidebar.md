@@ -27,7 +27,7 @@
 > * [PROGRAMMING: Movement](https://github.com/VRR-Production/TidyTrainers/wiki/Programming:-Movement-Related-Functions)
 > * [PROGRAMMING: State Changes](https://github.com/VRR-Production/TidyTrainers/wiki/Programming:-State-Changes)
 > * [PROGRAMMING: Particle Refinement](https://github.com/VRR-Production/TidyTrainers/wiki/Programming:-Particles-&-Refinement)
-> * [PROGRAMMING: Misc. Small Things](https://github.com/VRR-Production/TidyTrainers/wiki/Programming:-Misc-Small-Things)
+> * [PROGRAMMING: Details](https://github.com/VRR-Production/TidyTrainers/wiki/Programming:-Details)
 > * [PROGRAMMING: Main Project](https://github.com/VRR-Production/TidyTrainers/wiki/Programming:-Main-Project-&-Deliverables)
 ### Art
 > * [ART: Modeling Assistance](https://github.com/VRR-Production/TidyTrainers/wiki/Art-Team:-Modelling)
