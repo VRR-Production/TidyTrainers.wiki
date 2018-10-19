@@ -7,3 +7,5 @@
 # [Wiping / Cleaning Functionality](https://github.com/VRR-Production/TidyTrainers/wiki/Programming:-Wiping-&-Cleaning-Functionality)
 
 # [More Misc. Small Things](https://github.com/VRR-Production/TidyTrainers/wiki/Programming:-More-Misc.-Small-Things)
+
+# [Sound Ques](https://github.com/VRR-Production/TidyTrainers/wiki/Programming:--Sound-Ques)
