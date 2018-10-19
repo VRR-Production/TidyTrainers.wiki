@@ -1,4 +1,4 @@
-# [Moving with Complex Objects](https://github.com/VRR-Production/TidyTrainers/wiki/Programming:-Moving-with-Complex-Objects)
+# [Folding / Unfolding Complex Objects](https://github.com/VRR-Production/TidyTrainers/wiki/Programming:-Folding-and-Unfolding-Complex-Objects)
 
 
 # [Sweeping / Mopping / Vacuuming](https://github.com/VRR-Production/TidyTrainers/wiki/Programming:-Sweeping_Mopping--_Vacuuming)
