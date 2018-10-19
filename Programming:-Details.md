@@ -1,5 +1,3 @@
-# [Sound Ques](https://github.com/VRR-Production/TidyTrainers/wiki/Programming:--Sound-Ques)
-
 # [Snapping Items](https://github.com/VRR-Production/TidyTrainers/wiki/Programming:-Snapping-Items)
 
 # [Locked / Unlocked States](https://github.com/VRR-Production/TidyTrainers/wiki/Programming:-Lock-&-Unlock-States)
