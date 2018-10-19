@@ -1,94 +1,9 @@
-# Swappable Shaders to Show Where Things Should Be
+# [Swappable Shaders to Show Where Things Should Be](https://github.com/VRR-Production/TidyTrainers/wiki/Programming:-Swappable-Shaders)
 
-## Plan
-_I want a detailed plan, like, what sort of approach did you use. Explain what you intended if you can._
+# [Play Qued Videos / Object Change Before and After Videos ](https://github.com/VRR-Production/TidyTrainers/wiki/Programming:-Play-Qued-Videos--&-Object-Change)
 
-## Execution
-_Explain what you actually did. Use sample/snippets of code. How was this implemented? Where did you put the code?_ 
+# [Bed Making State Changes](https://github.com/VRR-Production/TidyTrainers/wiki/Programming:-Bed-Making-State-Changes)
 
-## Result
-_Leave a detailed explanation of what happened when tested. How many things broke? How did they break? Give specific examples. Be thorough._
+# [Laundry Bag State Changes](https://github.com/VRR-Production/TidyTrainers/wiki/Programming:-Laundry-Bag-State-Changes)
 
-## Issues
-_What specific bugs were discovered with your code? What are some guesses as to what caused the issue? Please number your issues so that they can be correlated with the fixes below._
-
-## Fixes
-_List any potential fixes, ideas for fixes, or what have you. Highlight the fixes that worked in some way. Please number the fixes to reflect the issues above._
-
-## BUGS 
-
-# Play Qued Videos / Object Change Before and After Videos 
-
-## Plan
-_I want a detailed plan, like, what sort of approach did you use. Explain what you intended if you can._
-
-## Execution
-_Explain what you actually did. Use sample/snippets of code. How was this implemented? Where did you put the code?_ 
-
-## Result
-_Leave a detailed explanation of what happened when tested. How many things broke? How did they break? Give specific examples. Be thorough._
-
-## Issues
-_What specific bugs were discovered with your code? What are some guesses as to what caused the issue? Please number your issues so that they can be correlated with the fixes below._
-
-## Fixes
-_List any potential fixes, ideas for fixes, or what have you. Highlight the fixes that worked in some way. Please number the fixes to reflect the issues above._
-
-## BUGS 
-
-# Bed Making State Changes
-
-## Plan
-_I want a detailed plan, like, what sort of approach did you use. Explain what you intended if you can._
-
-## Execution
-_Explain what you actually did. Use sample/snippets of code. How was this implemented? Where did you put the code?_ 
-
-## Result
-_Leave a detailed explanation of what happened when tested. How many things broke? How did they break? Give specific examples. Be thorough._
-
-## Issues
-_What specific bugs were discovered with your code? What are some guesses as to what caused the issue? Please number your issues so that they can be correlated with the fixes below._
-
-## Fixes
-_List any potential fixes, ideas for fixes, or what have you. Highlight the fixes that worked in some way. Please number the fixes to reflect the issues above._
-
-## BUGS 
-
-# Laundry Bag State Changes
-
-## Plan
-_I want a detailed plan, like, what sort of approach did you use. Explain what you intended if you can._
-
-## Execution
-_Explain what you actually did. Use sample/snippets of code. How was this implemented? Where did you put the code?_ 
-
-## Result
-_Leave a detailed explanation of what happened when tested. How many things broke? How did they break? Give specific examples. Be thorough._
-
-## Issues
-_What specific bugs were discovered with your code? What are some guesses as to what caused the issue? Please number your issues so that they can be correlated with the fixes below._
-
-## Fixes
-_List any potential fixes, ideas for fixes, or what have you. Highlight the fixes that worked in some way. Please number the fixes to reflect the issues above._
-
-## BUGS 
-
-# Sink Snake / Hose Pull Out
-
-## Plan
-_I want a detailed plan, like, what sort of approach did you use. Explain what you intended if you can._
-
-## Execution
-_Explain what you actually did. Use sample/snippets of code. How was this implemented? Where did you put the code?_ 
-
-## Result
-_Leave a detailed explanation of what happened when tested. How many things broke? How did they break? Give specific examples. Be thorough._
-
-## Issues
-_What specific bugs were discovered with your code? What are some guesses as to what caused the issue? Please number your issues so that they can be correlated with the fixes below._
-
-## Fixes
-_List any potential fixes, ideas for fixes, or what have you. Highlight the fixes that worked in some way. Please number the fixes to reflect the issues above._
-
-## BUGS 
+# [Sink Snake / Hose Pull Out](https://github.com/VRR-Production/TidyTrainers/wiki/Programming:-Sink-Snake-Hose-Pull-Out)
