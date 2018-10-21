@@ -58,18 +58,17 @@ Success, the Scale is reduced on the X axis by 1 when the program runs. Step 2 i
 
 This code lists its triggers as the left and right index fingers. Next I add in the function that will be called with the interaction. I also add in a switch to make sure that the scale isn't constantly decreasing:
 
-(
+
 bool pullTrigger = true;
-.
-.
-.
+
+
 if (pullTrigger == true)
             {
                 transform.localScale -= new Vector3(4.0f, 0.0f, 0.0f);
                 pullTrigger = false;
 
             }
-)
+
 
 
 
