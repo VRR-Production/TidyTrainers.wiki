@@ -39,8 +39,10 @@ Implementation of the cloth, the physics, and the code used to control the direc
 
 **2.4**- Implement code for the user interaction 
 
+**2.1** My goal for this was to create a plane that would be able to interact like a proper cloth but not be 1000 tris to get it to work right. I first imported to doorway to properly size out the curtain (the new build altered the size of the door but its inconsequential). The tether system in unity uses verts as their anchor points to become static, so when creating the plane, I needed to keep in mind the positioning of the verts and the poly count so that I would be able to set it up properly in unity. **Tests** included different ratios of horizonal to vertical divisions to the plane to see what reactions the physics system gave. With the goal of having as few polys as possible and taming as much erratic physics interaction as possible, I've landed on a plane with 100 horizontal divisions. 
 
 
+**2.2** The testing involved constantly setting up new models and adjusting them in the editor. Once a model is imported through an FBX, apply the cloth component to the model after placing it in the scene and add in the tethers by pressing the **edit cloth constraints** button (Button that looks like a shirt with a pin). To apply tethers, each vert is represented as a ball and you are now able to select large groups of them with your mouse. There is a check box called **Max Distance**. When checked on, any tethers selected will inherit the value listed in that box as well as the color associated with it. The number value is the maximum distance from the tether point that the cloth can stretch. Set to 0, the cloth will remain attached statically to that point. I tethered 2 verts every 4 verts on the top to 0 so that they would not move. Through testing, it became beneficial to control the motion of the bottom of the cloth, I tethered every 8th vert to a 0.2 constraint to allow a little motion so that 
 
 ## Result
 _Leave a detailed explanation of what happened when tested. How many things broke? How did they break? Give specific examples. Be thorough._
