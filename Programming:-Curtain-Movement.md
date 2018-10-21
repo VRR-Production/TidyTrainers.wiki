@@ -29,9 +29,13 @@ Implementation of the cloth, the physics, and the code used to control the direc
 --This section is shattered as far as productivity as oculus had broken on my system and mu8ch of my time was spent trying to get my system up and running again. In the end, the majority of implementation and testing was done in the last 2 days of the sprint.--
 
 **2.1** Create the plane that would become the cloth.
+
 **2.2** Set up cloth in engine to handle physics and scale
+
 **2.3** Rig tethers and tweak values to create the most believable interaction possible
+
 **2.4** Implement code for the user interaction 
+
 
 
 
