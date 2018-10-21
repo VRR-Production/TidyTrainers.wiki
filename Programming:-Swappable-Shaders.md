@@ -1,5 +1,17 @@
 ## Plan
 _I want a detailed plan, like, what sort of approach did you use. Explain what you intended if you can._
+Started out by searching up shaders/properties/subshaders
+https://docs.unity3d.com/Manual/SL-SubShaderTags.html
+https://docs.unity3d.com/Manual/SL-Properties.html
+
+-might need?
+https://docs.unity3d.com/Manual/SL-CullAndDepth.html
+
+-blending
+https://docs.unity3d.com/Manual/SL-Blend.html
+
+-transparency
+https://unity3d.com/learn/tutorials/topics/graphics/making-transparent-shader
 
 ## Execution
 _Explain what you actually did. Use sample/snippets of code. How was this implemented? Where did you put the code?_ 
