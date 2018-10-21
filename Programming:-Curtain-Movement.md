@@ -81,10 +81,13 @@ The curtain is now able to move when the finger buttons are pressed and the curt
 
 ## Issues
 -For whatever reason, the collision interaction is also based upon the teleport beam. Meaning that if the teleport beam is aimed and hitting the curtain, the collision is recognized as hitting the curtain and will subsequently activate.
+
  **Fixing:** need to try to figure out and separate collisions of hands and beam.
 
 -The curtains as of right now don't draw, they simply and instantly translate from one side to the other. The transition is instant and the physics freak out briefly but then return to normal.
- **Fixing:** Need to set the action on a timer that moves the curtain slowly.
+ 
+**Fixing:** Need to set the action on a timer that moves the curtain slowly.
 
 -Curtain scales only from the center. The Axis point cannot be altered from the center point so that the curtain can scale and move from left to right.
+
 _Fixed:_ Created the plane with the axis set to the side already and imported with those settings.
