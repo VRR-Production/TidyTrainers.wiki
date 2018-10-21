@@ -1,8 +1,30 @@
+## Goal
+Create a curtain for the sliding doorway that could be interactively drawn to gain access to the door.
+
 ## Plan
-_I want a detailed plan, like, what sort of approach did you use. Explain what you intended if you can._
+Use tethers on cloth to be able to hold select parts of the cloth in a static position, then program the interaction of the player to trigger the tethers to squish closer together to create a dynamic deformation in the non-static elements of the cloth.
 
 ## Execution
-_Explain what you actually did. Use sample/snippets of code. How was this implemented? Where did you put the code?_ 
+The first goal was to get my system working as well as acquire a working copy of the project. To sum up the first couple weeks of my work, Oculus only works with windows 10 and AMD is frustrating.
+
+**Phase 1:**
+The first real task at hand was to figure out how Unity handled its cloth mechanics. I was looking for a couple key attributes that would define the course of this project;
+
+1.1-How well the cloth interacts with itself and the environment
+1.2-If/how cloth can be tethered to the scene and what I would need to do to manipulate the tethers
+1.3-What level of coding would be required to create the curtains
+1.4-How would Oculus handle interacting with the cloth itself
+
+**1.1** The cloth system turned out to be nicely component based and wouldn't be a problem to implement onto the plane that would become the curtain. The simplest way to add it would be to **select your object**, go to **Components on the top bar**, drop down **Physics** and select **Cloth**. It comes with a long list of customizable attributes that will help us later make the cloth move more realistically. 
+
+**1.2** Looking into Unity's cloth system, I was pleased to find that there was a tether system in place within engine. Tethers are a system that allows the user to take an object that has physics applied to it and lock or freeze certain elements of that object so that it is not effected by the same motion that the rest of the object has. The importance of this system is that a curtain is hanging off of a rod with rings or chains allowing the rest of the cloth to drape off of those points attached to the rod, that is what our tethers will represent. A quick test of the tethers running in the scene allowed me to play with manipulating the scale sliders to be able to move the tethers the way I needed them to
+
+**1.3** In this phase, I was exploring options for what would be the best approach for creating the cloth between having a static animation vs. dynamic physics based movement. It was immediately clear that the animation route would be more time intensive and would require much more implementation, the real question was which would be more effective.
+
+**Phase 2:**
+
+
+
 
 ## Result
 _Leave a detailed explanation of what happened when tested. How many things broke? How did they break? Give specific examples. Be thorough._
