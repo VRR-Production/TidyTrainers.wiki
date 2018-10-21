@@ -10,10 +10,13 @@ The first goal was to get my system working as well as acquire a working copy of
 **Phase 1:**
 The first real task at hand was to figure out how Unity handled its cloth mechanics. I was looking for a couple key attributes that would define the course of this project;
 
-1.1-How well the cloth interacts with itself and the environment
-1.2-If/how cloth can be tethered to the scene and what I would need to do to manipulate the tethers
-1.3-What level of coding would be required to create the curtains
-1.4-How would Oculus handle interacting with the cloth itself
+**1.1**-How well the cloth interacts with itself and the environment
+
+**1.2**-If/how cloth can be tethered to the scene and what I would need to do to manipulate the tethers
+
+**1.3**-What level of coding would be required to create the curtains
+
+**1.4**-How would Oculus handle interacting with the cloth itself
 
 **1.1** The cloth system turned out to be nicely component based and wouldn't be a problem to implement onto the plane that would become the curtain. The simplest way to add it would be to **select your object**, go to **Components on the top bar**, drop down **Physics** and select **Cloth**. It comes with a long list of customizable attributes that will help us later make the cloth move more realistically. 
 
@@ -28,13 +31,13 @@ Implementation of the cloth, the physics, and the code used to control the direc
 
 --This section is shattered as far as productivity as oculus had broken on my system and mu8ch of my time was spent trying to get my system up and running again. In the end, the majority of implementation and testing was done in the last 2 days of the sprint.--
 
-**2.1** Create the plane that would become the cloth.
+**2.1**- Create the plane that would become the cloth.
 
-**2.2** Set up cloth in engine to handle physics and scale
+**2.2**- Set up cloth in engine to handle physics and scale
 
-**2.3** Rig tethers and tweak values to create the most believable interaction possible
+**2.3**- Rig tethers and tweak values to create the most believable interaction possible
 
-**2.4** Implement code for the user interaction 
+**2.4**- Implement code for the user interaction 
 
 
 
