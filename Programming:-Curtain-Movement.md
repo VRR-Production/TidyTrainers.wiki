@@ -63,11 +63,10 @@ bool pullTrigger = true;
 
 
 if (pullTrigger == true)
-            {
-                transform.localScale -= new Vector3(4.0f, 0.0f, 0.0f);
-                pullTrigger = false;
-
-            }
+{
+     transform.localScale -= new Vector3(4.0f, 0.0f, 0.0f);
+     pullTrigger = false;
+}
 
 
 
