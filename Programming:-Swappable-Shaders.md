@@ -3,6 +3,7 @@ _I want a detailed plan, like, what sort of approach did you use. Explain what y
 
 Started out by searching up shaders/properties/subshaders
 https://docs.unity3d.com/Manual/SL-SubShaderTags.html
+
 https://docs.unity3d.com/Manual/SL-Properties.html
 
 -might need?
@@ -11,7 +12,7 @@ https://docs.unity3d.com/Manual/SL-CullAndDepth.html
 -blending
 https://docs.unity3d.com/Manual/SL-Blend.html
 
--transparency
+-transparency video
 https://unity3d.com/learn/tutorials/topics/graphics/making-transparent-shader
 
 ## Execution
