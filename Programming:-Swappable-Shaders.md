@@ -1,5 +1,6 @@
 ## Plan
 _I want a detailed plan, like, what sort of approach did you use. Explain what you intended if you can._
+
 Started out by searching up shaders/properties/subshaders
 https://docs.unity3d.com/Manual/SL-SubShaderTags.html
 https://docs.unity3d.com/Manual/SL-Properties.html
