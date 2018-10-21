@@ -48,15 +48,27 @@ Implementation of the cloth, the physics, and the code used to control the direc
 
 **2.4** For the coding, I apply it step by step. The first step is to simply transform the scale of the cloth:
 
-**_void Start () {_**
-       **_transform.localScale -= new Vector3 (1.0f, 0.0f, 0.0f );_**
-	**_}_**
+void Start () {
+       transform.localScale -= new Vector3 (1.0f, 0.0f, 0.0f );
+	}
 
 Success, the Scale is reduced on the X axis by 1 when the program runs. Step 2 is to create the collision interaction for us to have a trigger for the scaling to happen. Using options from other code, interaction is done through this code: 
 
          (OVRInput.Get(OVRInput.RawButton.LIndexTrigger) || OVRInput.Get(OVRInput.RawButton.RIndexTrigger)
 
-This code
+This code lists its triggers as the left and right index fingers. Next I add in the function that will be called with the interaction. I also add in a switch to make sure that the scale isn't constantly decreasing:
+
+
+bool pullTrigger = true;
+.
+.
+.
+if (pullTrigger == true)
+            {
+                transform.localScale -= new Vector3(4.0f, 0.0f, 0.0f);
+                pullTrigger = false;
+
+            }
 
 
 
