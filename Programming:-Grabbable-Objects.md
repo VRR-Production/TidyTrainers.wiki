@@ -1,5 +1,5 @@
 ## Required Components
-All grabbable (specifically hold-able) objects must have the following components (preferably in this specific order):
+All grabbable (specifically hold-able) objects must have the following components:
 
 **STANDARD**
 1. Rigidbody
@@ -13,6 +13,8 @@ All grabbable (specifically hold-able) objects must have the following component
 1. VRTK_OutlineObjectCopyHighlighter
 1. VRTK_InteractHaptics
 1. VRTK_SDKTransformModify
+
+_preferrably keep scripts in this order_
 
 ## Relevant Specifications
 > 1 - Rigidbody | apply to parent
