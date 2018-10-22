@@ -8,7 +8,7 @@ All grabbable (specifically hold-able) objects must have the following component
 **SCRIPTS**
 1. VRTK_InteractableObject
 1. VRTK_SwapControllerGrabAction
-1. ChildOfControllerGrab
+1. VRTK_ChildOfControllerGrab
 1. VRTK_interactObjectHighlighter
 1. VRTK_OutlineObjectCopyHighlighter
 1. VRTK_InteractHaptics
@@ -41,6 +41,7 @@ _preferrably keep scripts in this order_
 * Thickness: 1 (for embedded objects whose outlines are otherwise difficult to see at 0.3)
 * decides how thick to make outline, necessary to show interact object highlighter
 > 7 - Interact Haptics | apply to parent
+* enables controller vibration
 * Haptics On Grab Settings → Strength On Grab: 0.75 
 > 8 - Transform Modify | apply to new game objects
 * allows custom gripping points on held objects
