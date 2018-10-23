@@ -1,19 +1,78 @@
 ## Plan
-_I want a detailed plan, like, what sort of approach did you use. Explain what you intended if you can._
-The bed first needs to have it's dirty sheets removed. For this we can have the current top sheet respond to being grabbed and placing a folded up version of itself into the users hand so it can be placed aside or in the bag like the videos show. After all the sheets are off you put clean ones on which would work just like before. The User then tucks the sheets in after all sheets are on.
+Make A script to handle changing mesh visibility in response to collisions. The first collision will work with just the hand to change from a dirty state to a bare state. Then it will only respond to collisions from a mesh with a "Sheets" tag to switch to a clean state.
 
 ## Execution
-_Explain what you actually did. Use sample/snippets of code. How was this implemented? Where did you put the code?_ 
-Create physics and collisions for the sheets and a collider for the bed. When the player goes to grab the sheets check for the top layer and put that in the players hand while removing it from the bed. After the user puts the sheet in the right spot let them take the next sheet. Later have the user place all the sheets onto the bed. create colliders at the corners to detect the hands touching them and switch the sheets to being tucked in.
+`namespace WestgateVRTS
+{
+    public class sheetReplacer : MonoBehaviour
+    {
 
+        public bool isClean;
+        public bool canUse;
+
+        public string state;
+
+        public GameObject dirtyModel;
+        public GameObject bareModel;
+        public GameObject cleanModel;
+
+        // Use this for initialization
+        void Start()
+        {
+            canUse = true;
+            isClean = false;
+            state = "dirty";
+            bareModel.SetActive(false);
+            cleanModel.SetActive(false);
+        }
+
+        void OnTriggerEnter(Collider col)
+        {
+            if (canUse == true)
+            {
+                canUse = false;
+                StartCoroutine(useCoolDown());
+                if (col.gameObject.tag == "Sheet" && state == "bare")
+                {
+                    isClean = true;
+                    state = "clean";
+                    bareModel.SetActive(false);
+                    cleanModel.SetActive(true);
+                }
+                if (state == "dirty")
+                {
+                    //possibly spawn dirty sheet meshes
+                    state = "bare";
+                    dirtyModel.SetActive(false);
+                    bareModel.SetActive(true);
+                }
+            }
+        }
+
+        IEnumerator useCoolDown()
+        {
+
+            float duration = 2f; // 3 seconds you can change this 
+                                 //to whatever you want
+            float normalizedTime = 0;
+            while (normalizedTime < duration)
+            {
+                normalizedTime += Time.deltaTime;
+                yield return null;
+            }
+            canUse = true;
+        }
+    }
+}` 
+The code here creates a variable to track the current state, whether the bed should respond to collisions, if the bed is currently clean and 3 GameObjects to store models that the code will switch between. on collision with the players hands the bed will switch to the "bare" state, stop itself from handling collisions for 3 seconds and toggle visibility of the "dirty" and "bare" models. the second collision will only trigger if the user is placing sheets onto the bed and will then toggle visibility on the "bare" and "clean" models.
 ## Result
-_Leave a detailed explanation of what happened when tested. How many things broke? How did they break? Give specific examples. Be thorough._
+The Code works as expected with the correct models displaying when they're supposed to.
 
 ## Issues
-_What specific bugs were discovered with your code? What are some guesses as to what caused the issue? Please number your issues so that they can be correlated with the fixes below._
+Currently waiting on the modeling team to model the bed.
 
 ## Fixes
-_List any potential fixes, ideas for fixes, or what have you. Highlight the fixes that worked in some way. Please number the fixes to reflect the issues above._
+
 
 ## BUGS 
-
+None known as of yet.
