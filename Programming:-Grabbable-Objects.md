@@ -54,3 +54,41 @@ _preferrably keep scripts in this order_
 **orientation tips:**
 * LEFT: z (blue) forward, x (red) up
 * RIGHT: z (blue) forward, x (red) down 
+
+<pre>
+using UnityEngine;
+using VRTK;
+using VRTK.GrabAttachMechanics;
+using VRTK.SecondaryControllerGrabActions;
+using VRTK.Highlighters; //added KP
+
+/// <summary>
+/// Written by Stephen R Ouellette
+/// This script is used to get all required components
+/// on an object that is grabbable
+/// modified by Kailani 22 October 2018
+/// </summary>
+
+namespace WestgateVRTS {    //KP added namespace
+[RequireComponent(typeof(VRTK_InteractHaptics))]                    //KP last
+[RequireComponent(typeof(VRTK_OutlineObjectCopyHighlighter))]       //KP 
+[RequireComponent(typeof(VRTK_InteractObjectHighlighter))]          //KP
+[RequireComponent(typeof(VRTK_ChildOfControllerGrabAttach))]
+[RequireComponent(typeof(VRTK_SwapControllerGrabAction))]
+[RequireComponent(typeof(VRTK_InteractableObject))]
+[RequireComponent(typeof(Rigidbody))]                               //KP first
+
+[ExecuteInEditMode]     //KP
+    public class VRTK_RequireComponent_Grabbable : MonoBehaviour {
+
+        // KP automatically sets variables to the values below (remove script to change)
+        void Update() {
+            GetComponent<VRTK_InteractableObject>().isGrabbable = true;
+            GetComponent<VRTK_InteractObjectHighlighter>().grabHighlight = new Color(0.3f, 0.909804f, 0.7058824f, 1f);
+            GetComponent<VRTK_OutlineObjectCopyHighlighter>().thickness = 0.3f;
+            GetComponent<VRTK_InteractHaptics>().durationOnGrab = 0.1f;
+            GetComponent<VRTK_InteractHaptics>().strengthOnGrab = .75f;
+        }
+    }
+}
+</pre>
