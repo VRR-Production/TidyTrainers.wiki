@@ -1,8 +1,31 @@
->Assigned to Kailani Piñon | Last Updated: Thursday 10-18-2018
+>Assigned to Kailani Piñon | Last Updated: Tuesday 10-30-2018
 
 ## Plan
-### Weekly Asset Retrieval Deadlines: Saturday 12:00pm
-_Assets are expected to be received in a timely manner for sufficient time to implement them. Assets received before Saturday (12:00pm) are the most ideal. Anything received afterwards is less likely to be implemented until the following week._
+### End-of-Sprint Asset Retrieval Deadlines: Friday 11:59pm
+_Assets are expected to be received in a timely manner for sufficient time to implement them. Assets received before Friday (11:59pm at the end of a sprint) are the most ideal. The sooner the better. Anything received afterwards is less likely to be implemented until the following week._
+
+_If submitted to GitHub by the end of Friday (or sooner), the assets are then ready to be accessed by Saturday morning. This provides a 2 day window (Saturday and Sunday) to import, set up, place, and most importantly -TEST- the appropriate assets in the scene.The Friday deadline is especially important given the volume of assets and the varying types of assets being received. The following assets are roughly received each week and require time to set up and place:_
+
+1. 10+ models [requires texture application + scene placement (fair ammount of scaling + matching reference images/videos]
+1. 30+ textures [require material setup, particularly Unity's Render Mode settings (metallic or albedo)]
+1. 8+ sprites [requires Unity Texture Type adjustments set to "Sprite (2D & UI)" + scene placement]
+1. 2+ prefabs [requires placement + testing]
+1. audio TBD
+
+Time breakdown (specially related to how the main project is updated):
+1. importing assets to Unity **1-4 minutes per import session** (typically importing 2-3 times a week, 3-12 minutes)
+1. model placement (scene layout / level design) **2-6 minutes per asset** (20-60 minutes)
+1. texture + material setup and application **2 minutes per material** (12-20 minutes)
+1. sprite setup **1-4 minutes laying out** depending on assets received (4-20 minutes)
+1. recording issues **1-4 minutes each** (20-60 minutes a week)
+1. active communication with team regarding issues + requests **5-20 minutes per message** (8+ messages a week, 40-160 minutes)
+1. attempts to fix issues **5-40 minutes per issue** (5+ addressed a week, 25-200 minutes)
+1. audio TBD
+1. main project updates **10-30 minutes** (usually Saturdays, 30 minutes)
+1. sharing main project via GitHub **6 hours** (15-60 minutes to zip, 4-6 hours to upload)
+
+I typically EXCLUDE the upload time from my hours, as I don't consider it active working time, although I might note 15 minutes meant to include the initiation of the zip, the commit, pushing, and posting upload notices via Discord.
+
 ### Quality Assurance: Artist → Programmer → Main Project
 _Assets will be funneled through the appropriate programmer to ensure that the appropriate scripts and components are applied before being imported as prefabs into the main project. Assets that haven't been tested and set up with their bare minimum components or transform adjustments (if necessary) will not be added to the main project. These components and adjustments are typically the following:_
 * models: colliders, scripts, textures (if available at the time), scale adjustments (if necessary)
