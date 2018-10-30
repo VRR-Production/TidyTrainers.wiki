@@ -144,13 +144,20 @@ Okay to start, this is the green shader(correct object placement), following the
 ## Issues
 _What specific bugs were discovered with your code? What are some guesses as to what caused the issue? Please number your issues so that they can be correlated with the fixes below._
 
+Misspellings and forgetting ; 
+
 ## Fixes
 _List any potential fixes, ideas for fixes, or what have you. Highlight the fixes that worked in some way. Please number the fixes to reflect the issues above._
+
+1. Reviewing my code and making sure things are spelled correctly, and looking back at the console in Unity to further understand the problem.
 
 ## BUGS 
 
 
 ## Fixes
 _List any potential fixes, ideas for fixes, or what have you. Highlight the fixes that worked in some way. Please number the fixes to reflect the issues above._
+
+1.hope to fix the green shader by adding the specular map if possible
+2. get the red shader(incorrect object placement) to blink/pulsate to indicate to the player they did really wrong
 
 ## BUGS 
