@@ -27,6 +27,7 @@ https://docs.unity3d.com/Manual/SL-VertexFragmentShaderExamples.html
 ## Execution
 _Explain what you actually did. Use sample/snippets of code. How was this implemented? Where did you put the code?_ 
 
+///////////////////////////////
 Shader "Custom/State_Correct"
 {
 	Properties
