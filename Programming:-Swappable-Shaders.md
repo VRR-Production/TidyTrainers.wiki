@@ -10,8 +10,8 @@ https://docs.unity3d.com/Manual/SL-Properties.html
 https://docs.unity3d.com/Manual/SL-CullAndDepth.html
 
 -blending
-
 https://docs.unity3d.com/Manual/SL-Blend.html
+
 ^much help
 
 -transparency video
