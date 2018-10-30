@@ -27,7 +27,7 @@ https://docs.unity3d.com/Manual/SL-VertexFragmentShaderExamples.html
 ## Execution
 _Explain what you actually did. Use sample/snippets of code. How was this implemented? Where did you put the code?_ 
 
-///////////////////////////////
+
 Shader "Custom/State_Correct"
 {
 	Properties
@@ -138,6 +138,8 @@ Shader "Custom/State_Correct"
 
 ## Result
 _Leave a detailed explanation of what happened when tested. How many things broke? How did they break? Give specific examples. Be thorough._
+
+Okay to start, this is the green shader(correct object placement), following the unity documentation on adding multiple textures i was able to do that properly and integrate the transparency once i had that figured out. Things would break by silly mistakes by misspellings and forgetting the ; because of course.
 
 ## Issues
 _What specific bugs were discovered with your code? What are some guesses as to what caused the issue? Please number your issues so that they can be correlated with the fixes below._
