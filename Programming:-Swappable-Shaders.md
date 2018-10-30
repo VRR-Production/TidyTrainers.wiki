@@ -15,10 +15,14 @@ https://docs.unity3d.com/Manual/SL-Blend.html
 
 -transparency video
 https://unity3d.com/learn/tutorials/topics/graphics/making-transparent-shader
+
 ^Definitely helped
 
 https://docs.unity3d.com/Manual/SL-VertexFragmentShaderExamples.html
+
 ^ Really really helped
+
+
 ## Execution
 _Explain what you actually did. Use sample/snippets of code. How was this implemented? Where did you put the code?_ 
 
