@@ -52,3 +52,8 @@ I currently have the button correctly appears with the clipboard and does telepo
 ### Issues
 Currently you correctly teleport to the cart and teleport back to where you were but after that when the empty game object (oldPos) gets reattached to the parent(the button) it should be positioned 0,0,0 according to this "                             oldPos.transform.position = new Vector3(0,0,0);" but it doesn't, it gets offset and when it's not zero-ed under the parent and since the parent itself is childed under the clipboard any rotation of the hand rotates the empty game object(oldPos) tremendously.
 
+#### Fixes
+
+used ****local**** transform to have the game object reset to 0,0,0 in relation to its parent which centered it.
+
+                            oldPos.transform.localPosition = new Vector3(0,0,0);
