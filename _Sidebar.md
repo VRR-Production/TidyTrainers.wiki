@@ -29,6 +29,7 @@
 > * [PROGRAMMING: Particle Refinement](https://github.com/VRR-Production/TidyTrainers/wiki/Programming:-Particles-&-Refinement)
 > * [PROGRAMMING: Details](https://github.com/VRR-Production/TidyTrainers/wiki/Programming:-Details)
 > * [PROGRAMMING: Main Project](https://github.com/VRR-Production/TidyTrainers/wiki/Programming:-Main-Project-&-Deliverables)
+> * [PROGRAMMING: Prefabs](https://github.com/VRR-Production/TidyTrainers/wiki/Programming:-Prefabs)
 ### Art
 > * [ART: Modeling Assistance](https://github.com/VRR-Production/TidyTrainers/wiki/Art-Team:-Modelling)
 > * [ART: Texturing](https://github.com/VRR-Production/TidyTrainers/wiki/Art-Team:-Texturing)
