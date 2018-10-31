@@ -1,5 +1,5 @@
 This script detects the controller and when its grabbed, **Customizable** way of interacting with game objects.
-
+use it with VRTK_Interactable_Object script but uncheck "Is Grabbable", you can also use it with VRTK_InteractObjectHighlighter script if you want to highlight it.
 
 ```
 
