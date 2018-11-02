@@ -1,1 +1,9 @@
-UNDER CONSTRUCTION
+At the beginning of every work period (usually in class) we spend about 5-10 minutes in what we call the Daily Stand Up... because we are standing. (Of course, exceptions are made for disabilities and personal needs.) We stand for this meeting in order to keep the time spent in this meeting low. We do not under any circumstances want to spend more than 15 min in this meeting. If we see that we are exceeding more than 15 minutes it is the responsibility of Thea, Nikki, or one of the Team Leads to point out that additional discussion can be had in a smaller group meeting. We want our worker bees to be working as much as they can. Some people are only able to work in class, so we need to make the most of that time.
+
+# How to Host a Stand Up
+
+Stand Ups start with a quick run down of the itinerary, what we have going on for that day, what order things are going to be done in, and how much time is allotted for each activity outside of the team's work time. 
+
+Next, each Team Lead then goes around and talks briefly about what has been accomplished since the last stand up, and what is intended to be accomplished before the next stand up. This is to be kept _short_ and _explicit_. That is to say that the team lead needs to explain these two points as specifically as they can in as little words as possible. 
+
+Finally, this is a point where any major questions as to who is working on what may be answered. This is also the time to bring up challenges or suggestions that were run into over the course of the week. If there were challenges that effect the entire group, the challenge will briefly be addressed and fixed with the entire team present (you never know who is going to make that crucial suggestion that could fix everything). If the challenge does not effect the entire group, it is acknowledged and moved into a smaller group discussion with those involved.
