@@ -1,1 +1,5 @@
-UNDER CONSTRUCTION
+Mid-term and at the end of the term, the team has a Retrospective, or Post-mortum concerning the project to date. It's there that we talk about issues we have had up to that point, address concerns, and brainstorm possible solutions that we can take with us into the next sprint/half of the term.
+
+While these meetings may seem like a waste of time, they are an important part of the process and can increase the overall flow of the project. 
+
+It is in these meetings that problems and blocks are brought to the attention of the team. If someone has been struggling up to that point this is where we find out. This is also where we make plans and adjustments on how to address blocks, and where we are given the leeway to change gears and adjust focus as needed. If we are lagging behind, this is where we are given the chance to brainstorm ideas on how to catch up. If we are ahead, it is where we can talk about our successes and what other possible work we will be able to take on.
