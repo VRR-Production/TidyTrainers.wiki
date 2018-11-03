@@ -28,9 +28,9 @@ _Execution_: Simple plan and simple implementations as well. Unity has a Video P
 
 5- Attach the video to the albido of the Material (Select the Material and at the top in the inspector, add the video Render Texture to it)
 
-6- Switch on Emission and turn off everything under Forward Rendering Options (Still within the Material Inspector, turning on the Emissions will allow the video to self-illuminate and turning off the other options makes it so that light does not affect the canvas so that we can have consistent lighting on the video)
+6- **Switch on Emission** and **turn off everything under Forward Rendering Options** (Still within the Material Inspector, turning on the Emissions will allow the video to self-illuminate and turning off the other options makes it so that light does not affect the canvas so that we can have consistent lighting on the video)
 
-7- Create a Canvas and add a Video Player Component and a UI > Image Component to it.
+7- Create a Canvas and add a Video Player Component and a UI > Image Component to it (The video player needs to have **Play On Awake, Wait for First Frame, and Loop turned Off**)
 
 8- Add the raw .MP4 file into the Video Player (add it to Video Clip, make sure the source on the player is set to Video Clip)
 
@@ -39,6 +39,44 @@ _Execution_: Simple plan and simple implementations as well. Unity has a Video P
 At this point we have created a way for the video to play (Video Player Component), created the screen for the video to play on (Canvas and the UI Image Components), created a way to attach the video to the canvas (the Material that says that the video is the Texture), and we have linked them together in the inspector. 
 
 **From this point on, Video Player will be referring to the whole structure we have just created as we will be creating general controls for all of it.**
+
+**_Scripting_**: The goal for the script is to create a method for hide/un-hide as well as start/stop the video player so that it will only activate and play when triggered by the player interacting with certain objects. First thing we need to do is make sure that our script has access to all the components it needs: 
+
+`
+
+    public VideoPlayer videoPlayer;      //Creates a slot in the inspector that allows us to drag and drop the
+ 
+    public Canvas canvas;                //component we want to use. One for the video player, Canvas, and the
+
+    public GameObject asset;             // GameObject (model) we want to interact with to get it to work.
+
+                                         // This is the same as creating variables with type names
+    void Awake ()             
+    {
+        videoPlayer.GetComponent<VideoPlayer>();                //this code assigns the components to the variables we
+
+        canvas.GetComponent<Canvas>();                          //created so that we can use each of their data.
+
+        asset.GetComponentInChildren<SwapObject_Cntrl>();       // <-- Here we are actually getting information from 
+
+                                                                // another script that I attached to this game object.
+    }`
+
+This code assigns the components as well as tells the the program to assign them first thing before the program runs.
+Moving on:
+
+`  
+private void Start()
+
+    {
+
+        videoPlayer.Pause();                   //Easy command the video player understands by default to 
+
+        canvas.enabled = false;
+
+    }`
+
+
 
 
 
