@@ -65,8 +65,7 @@ At this point we have created a way for the video to play (Video Player Componen
 This code assigns the components as well as tells the the program to assign them first thing before the program runs.
 Moving on:
 
-`  
-private void Start()                          //Code that runs at the very start before anything else
+` private void Start()                            //Code that runs at the very start before anything else
 
     {
 
@@ -76,8 +75,30 @@ private void Start()                          //Code that runs at the very start
 
     }`
 
+Then:
 
+`  private void Update()
+    {
 
+        if(SwapObject_Cntrl.objectTriggered == true)      //Bool I set up in the Objects code that is triggered when 
+        {                                                 //the user picks up the linked object (more on that later)
+
+            canvas.enabled = true;                        //Unhides the canvas (this being first is important)
+
+            videoPlayer.Play();                           //Starts playing the video
+
+        }
+    }`
+
+The only challenge this presented was getting the trigger right, but that will be covered later.
+
+**Future Goals**:
+
+-Currently im working on attaching this canvas to the camera to move around with the user view. Problems with proper scaling are stalling progress.
+
+-Creating interactive buttons for start/stop/rewind the video
+
+_Goals are currently under review for implementation. Updating when decision is made._
 
 
 ## Result
