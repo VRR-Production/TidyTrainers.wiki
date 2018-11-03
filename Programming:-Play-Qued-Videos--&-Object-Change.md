@@ -36,6 +36,10 @@ _Execution_: Simple plan and simple implementations as well. Unity has a Video P
 
 9- Add the Material we created to the Image Component
 
+At this point we have created a way for the video to play (Video Player Component), created the screen for the video to play on (Canvas and the UI Image Components), created a way to attach the video to the canvas (the Material that says that the video is the Texture), and we have linked them together in the inspector. 
+
+**From this point on, Video Player will be referring to the whole structure we have just created as we will be creating general controls for all of it.**
+
 
 
 ## Result
