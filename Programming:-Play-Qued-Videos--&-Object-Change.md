@@ -66,13 +66,13 @@ This code assigns the components as well as tells the the program to assign them
 Moving on:
 
 `  
-private void Start()
+private void Start()                          //Code that runs at the very start before anything else
 
     {
 
-        videoPlayer.Pause();                   //Easy command the video player understands by default to 
-
-        canvas.enabled = false;
+        videoPlayer.Pause();                   //video player understands by default _.Pause_ to pause the video   
+                                                                
+        canvas.enabled = false;                //again, simple default code that hides the canvas in the scene
 
     }`
 
