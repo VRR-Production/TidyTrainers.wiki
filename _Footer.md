@@ -1,1 +1,1 @@
-*name - have since left their position
+Part 1 is done, workin more on it after sleep
