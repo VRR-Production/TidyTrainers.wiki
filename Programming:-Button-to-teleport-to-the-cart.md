@@ -57,3 +57,24 @@ Currently you correctly teleport to the cart and teleport back to where you were
 used ****local**** transform to have the game object reset to 0,0,0 in relation to its parent which centered it.
 
                             oldPos.transform.localPosition = new Vector3(0,0,0);
+
+
+
+##### How to setup
+
+-Attach teleportButtonPosition under (clipboard_left) game object since we need it to appear/disappear with the clipboard.
+-We position teleportButtonPosition in the desired location leaving teleportButton game object (0,0,0)
+-in teleportButton game object we
+* check enable teleport
+* feed Destination with the transform we wish to teleport to (a game object not under the players
+tree to avoid it from moving with player)
+* Old pos is the game object under the teleportButton game object which we leave behind after 
+teleporting to destination to go back to where we were.
+-TeleportToCart game object has VRTK_HeightAdjustTeleport to allow teleporting, (*optional* have
+transform follow on TeleportToCart if you wish to include an independent game object which is not necessary in 
+our situation)
+
+Here are ScreenShots
+https://imgur.com/a/sVwuPsr
+
+
