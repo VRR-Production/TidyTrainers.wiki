@@ -12,6 +12,31 @@ This project is split up into a few different parts:
 
 **UI Setup**: The most ongoing part of the project that involves the implementation of these systems to attach to the proper objects and video players. This is also the part that involves the most co-ordination with UI tweaking and pipeline(ing...), so this is either subject to change and updates.
 
+### Video Player
+
+_initial plan_: Create canvas to place in the scene that will handle the video that can be moved and oriented properly to get the players attention and not hurt their eyes.
+
+_Execution_: Simple plan and simple implementations as well. Unity has a Video Player Component that is pretty intuitive and easy to manage. I set up a small canvas in the scene and set it near the counter to test. From what I researched, the video player can attach to a **Render Texture**, so I added a UI_Image to the canvas which takes a **Material** attachment. So to break it down:
+
+1- Find a desired _.MP4_ video
+
+2- Import video with audio attached (usually a default action)
+
+3- Create a Render Texture (right click in project folder and select Render Texture)
+
+4- Create a Material out of the Render Texture (Right click on the Render Texture and go to Create > Material
+
+5- Attach the video to the albido of the Material (Select the Material and at the top in the inspector, add the video Render Texture to it)
+
+6- Switch on Emission and turn off everything under Forward Rendering Options (Still within the Material Inspector, turning on the Emissions will allow the video to self-illuminate and turning off the other options makes it so that light does not affect the canvas so that we can have consistent lighting on the video)
+
+7- Create a Canvas and add a Video Player Component and a UI > Image Component to it.
+
+8- Add the raw .MP4 file into the Video Player (add it to Video Clip, make sure the source on the player is set to Video Clip)
+
+9- Add the Material we created to the Image Component
+
+
 
 ## Result
 _Leave a detailed explanation of what happened when tested. How many things broke? How did they break? Give specific examples. Be thorough._
