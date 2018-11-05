@@ -100,6 +100,16 @@ The only challenge this presented was getting the trigger right, but that will b
 
 _Goals are currently under review for implementation. Updating when decision is made._
 
+### Object Switching
+
+The idea for getting this done was to attache 2 objects to on another and have them switch depending on what triggers were activated. The plan finally boiled down to needing to create a separate object that had all the components of an interactive object, with the mesh's parented underneath that object stripped down to their transform and their mesh render components. 
+
+To test I took 2 similar in size objects ( knife and a bottle opener) and tried to get them to move the same way. A simple parenting did the trick but I needed them to both be parented to the same object so that they were both equal. At this point I just parented them under the same empty GameObject. 
+
+Within that empty GameObject, I put in all the handles for VRTK that I got from one of the knives into the empty GameObject so that VRTK would think to grab the box collier on the GameObject instead of the mesh's. I Had to make sure the mesh's lined up nicely with each other because the transition between models would require them to be right on top of each other to work smoothly.
+
+
+
 
 ## Result
 _Leave a detailed explanation of what happened when tested. How many things broke? How did they break? Give specific examples. Be thorough._
