@@ -30,6 +30,7 @@
 > * [PROGRAMMING: Details](https://github.com/VRR-Production/TidyTrainers/wiki/Programming:-Details)
 > * [PROGRAMMING: Main Project](https://github.com/VRR-Production/TidyTrainers/wiki/Programming:-Main-Project-&-Deliverables)
 > * [PROGRAMMING: Prefabs](https://github.com/VRR-Production/TidyTrainers/wiki/Programming:-Prefabs)
+> * [PROGRAMMING: Grabbable Objects](https://github.com/VRR-Production/TidyTrainers/wiki/Programming:-Grabbable-Objects)
 ### Art
 > * [ART: Modeling Assistance](https://github.com/VRR-Production/TidyTrainers/wiki/Art-Team:-Modelling)
 > * [ART: Texturing](https://github.com/VRR-Production/TidyTrainers/wiki/Art-Team:-Texturing)
