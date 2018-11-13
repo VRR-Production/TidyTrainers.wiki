@@ -1,14 +1,18 @@
 ## Plan
-_I want a detailed plan, like, what sort of approach did you use. Explain what you intended if you can._
+_Using C# OnCollisionEnter method I will implement a combination of Oculus and Unity Sound systems to achieve 3D spatial sound that will enable the user to differentiate between sounds that are louder in their left/right ear. 
 
 ## Execution
-_Explain what you actually did. Use sample/snippets of code. How was this implemented? Where did you put the code?_ 
-
+_Create a script "playOnCollision.cs". Main code uses OnCollisionEnter method:
+`void OnCollisionEnter(Collision collision) {
+GetComponent<AudioSource>().Play();
+nextPlayTime = Time.time + coolDownTime;
+}
+`
 ## Result
-_Leave a detailed explanation of what happened when tested. How many things broke? How did they break? Give specific examples. Be thorough._
+_Initial tests didn't include the cooldown timer. This caused the sound to loop continuously sometimes when the colliders were just touching for just a few seconds. This led to the inclusion of the coolDownTime function to prevent unnatural loops. 
 
 ## Issues
-_What specific bugs were discovered with your code? What are some guesses as to what caused the issue? Please number your issues so that they can be correlated with the fixes below._
+_Collision style elements require cooldowns to prevent looping.
 
 ## Fixes
 _List any potential fixes, ideas for fixes, or what have you. Highlight the fixes that worked in some way. Please number the fixes to reflect the issues above._
