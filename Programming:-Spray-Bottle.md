@@ -1,6 +1,8 @@
 ## Plan
 _I want a detailed plan, like, what sort of approach did you use. Explain what you intended if you can._
 
+Well step one was to make my own texture with at least 9 different version of the spray and utilizing the animation tab on the particle effect. So go into photoshop and make a 768 x 768 pixel file and enable the grid. Have a black background and create new layer and work in new layer. Once in new layer change brush color to white and find a good brush that is a little splatter and could pass off as fine particles. Then add a Gaussian blur slightly like .2  - .4 or so, up to you. and then go back in with the brush and add in a couple fine particles with brush. Lastly soften up the edges with the eraser tool with the opacity knocked down immensely. It'll tone down the FX so its less intense in engine. so make sure it is 32 bit when saving as targa or png(maybe). And then plan to fix particle is mess with size over lifetime and speed of the spray.
+
 ## Execution
 _Explain what you actually did. Use sample/snippets of code. How was this implemented? Where did you put the code?_ 
 
